@@ -23,3 +23,9 @@ No., Time, Source, Destination, Protocol, Length, Info.
 - Only port scan, SYN flood and UDP flood are learned. ICMP and other attacks are not.
 - "Block attacker" assumes the attacker's IP is already known.
 - The defences act only inside the simulation.
+
+****Project has been successfully completed by 
+Istuti Arora 
+Sanjana Kumari 
+Shraddha Singh
+Swarna Samriddhi

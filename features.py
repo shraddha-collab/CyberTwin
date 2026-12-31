@@ -1,4 +1,3 @@
-"""Turns Wireshark-style packet rows into one feature row per source IP per 5 s."""
 import pandas as pd
 
 WINDOW = 5

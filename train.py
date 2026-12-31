@@ -1,4 +1,3 @@
-"""Builds a simulated dataset, trains both models and saves them."""
 import joblib
 import pandas as pd
 from sklearn.ensemble import IsolationForest, RandomForestClassifier

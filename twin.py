@@ -1,4 +1,3 @@
-"""Digital twin: a small virtual network that produces traffic and applies defences."""
 import numpy as np
 import pandas as pd
 
@@ -21,7 +20,7 @@ def simulate(scenario="Normal", seconds=60, seed=0):
                 flag = "[SYN]" if not udp and rng.random() < 0.08 else "[ACK]"
                 add(sec + rng.random(), c, SERVER, "UDP" if udp else "TCP",
                     rng.integers(60, 1400), f"{rng.integers(40000, 60000)} > {port} {'' if udp else flag}")
-        # attack runs through the middle of the capture
+        
         if scenario == "Normal" or not seconds // 4 <= sec < 3 * seconds // 4:
             continue
         for _ in range(int(rng.integers(40, 120))):
